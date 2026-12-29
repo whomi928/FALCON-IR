@@ -1,0 +1,16 @@
+.venv/
+venv*/
+__pycache__/
+*.pyc
+.DS_Store
+*:Zone.Identifier
+*.bak*
+*.tif
+*.tiff
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+data/

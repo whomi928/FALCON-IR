@@ -1,0 +1,7 @@
+# On top of the torch, torchvision, numpy and OpenCV pins in the Dockerfile.
+scipy==1.13.1
+kornia==0.8.1
+einops==0.8.1
+yacs==0.1.8
+loguru==0.7.3
+pyproj==3.6.1
